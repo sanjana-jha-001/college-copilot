@@ -1,4 +1,9 @@
-# 🎓 College Copilot - private, offline AI for one student
+# 🎓 College Copilot — Private, Offline AI for Students
+
+![Status](https://img.shields.io/badge/Deployment-Not_Deployed_(Local)-lightgrey?style=flat-square)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/Local_LLM-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 Reads scattered college info (WhatsApp exports, notice PDFs, screenshots), matches it to the student's
 subjects/attendance/interests and answers: **"What matters for ME right now and what should I do?"**
@@ -19,3 +24,12 @@ subjects/attendance/interests and answers: **"What matters for ME right now and 
 
 ## Why open source
 Private chats and attendance never leave the laptop, works with no internet, model is swappable, costs nothing.
+
+## Files
+- `app.py` — Streamlit web interface.
+- `core.py` — Chat parsing, ranking, attendance math, and LLM helpers.
+- `sample_chat.txt` — Sample WhatsApp export for quick testing.
+- `requirements.txt` — Python dependencies.
+
+## Deployment Status
+**Not deployed** (built to run offline on your machine so private chats and attendance never leave the laptop).
